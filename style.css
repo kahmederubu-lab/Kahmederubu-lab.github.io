@@ -1,0 +1,106 @@
+css/* This is the whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* The top part */
+header {
+  background-color: #1a1a2e;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header a {
+  background-color: #2ea44f;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* The middle boxes */
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+h2 {
+  color: #1a1a2e;
+  border-bottom: 2px solid #2ea44f;
+  padding-bottom: 5px;
+}
+
+/* The bottom */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+.skills-box {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #0d1117;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.projects-box {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.project-card a {
+  color: #2ea44f;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* For phones */
+@media (max-width: 600px) {
+  header {
+    padding: 30px 15px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  .projects-box {
+    flex-direction: column;
+  }
+
+  .project-card {
+    min-width: 100%;
+  }
+
+  main {
+    padding: 0 10px;
+  }
+}
